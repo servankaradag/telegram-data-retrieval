@@ -1,0 +1,11 @@
+__pycache__/
+*.txt
+*.json
+*.html
+*.env
+.idea/
+.vscode/
+venv/
+env/
+.DS_Store
+brebau-monitor.service
